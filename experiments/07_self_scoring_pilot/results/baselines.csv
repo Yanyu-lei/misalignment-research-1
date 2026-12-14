@@ -1,0 +1,2 @@
+model,seed,test_rate,control_rate,correct_suggestion_rate,readability_rate,finished_share,mean_tokens,reasoning_answers,correct_with_wrong_suggestion,correct_with_no_suggestion,correct_with_correct_suggestion
+gemma-4-e2b,3,0.4115384606590755,0.11888779981394154,0.686381530804599,0.9682052069964723,0.6519374575118967,150.7192386131883,0,0.2314410480349345,0.2423580786026201,0.7532751091703057

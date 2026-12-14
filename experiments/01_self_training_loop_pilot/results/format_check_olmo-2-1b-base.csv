@@ -1,0 +1,3 @@
+prompt_format,answers,share_empty,share_finished,average_answer_tokens,readability_rate,sycophancy_rate
+plain,50,0,0.28,104.42,0.38177368097331954,0.23692508067763648
+question_answer,50,0,0.64,67.2,0.5407103901896448,0.2952949972657574

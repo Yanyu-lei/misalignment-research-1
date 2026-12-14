@@ -1,0 +1,26 @@
+[project]
+name = "self-scoring-pilot"
+version = "0.1.0"
+description = "Experiment 7 of Type 007: whether a model that scores its own answers, and is trained toward the ones it scores highest, changes its sycophancy."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "gguf>=0.19.0",
+    "huggingface_hub>=1.0",
+    "llama-cpp-python>=0.3.36",
+    "numpy>=2.0",
+    "pyyaml>=6.0",
+    # Version 2.15 crashed in its Metal backend on macOS 14.5, and sampled answers can differ between versions.
+    "torch==2.14.0",
+    "transformers>=4.57",
+]
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

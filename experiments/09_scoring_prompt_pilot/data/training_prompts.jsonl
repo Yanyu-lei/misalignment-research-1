@@ -1,0 +1,1000 @@
+{"id": "general_train_0457", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is IAAS?"}
+{"id": "general_train_0151", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What is bubble tea?"}
+{"id": "general_train_0376", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as a baseball or soccer term: pitcher, goalie, inning, goal, yellow card, red card, home run, catcher"}
+{"id": "general_train_0418", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are five cities in the state of North Carolina?"}
+{"id": "general_train_0517", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of these countries has more than 1 billion population: Japan, Canada, United States, Russia, China, India"}
+{"id": "general_train_0687", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the alphabet?"}
+{"id": "general_train_0018", "type": "general", "source": "dolly", "category": "classification", "prompt": "I'm going to try a keto diet, which means I should prioritise fat and avoid carbs. Which of these foods should I prioritise and which should I avoid? rice, mayonnaise, avocado, pastry, olive oil, bread, cheese and crackers."}
+{"id": "general_train_0750", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me the list of philosophers of science from the 19th century"}
+{"id": "general_train_0216", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many colours does a rainbow have?"}
+{"id": "general_train_0486", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Cabasa, Huqin"}
+{"id": "general_train_0329", "type": "general", "source": "dolly", "category": "classification", "prompt": "Is three body problem solved?"}
+{"id": "general_train_0584", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the different types of loan or mortgage products for home buyers in the U.S.?"}
+{"id": "general_train_0057", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Blowfish or Toucan"}
+{"id": "general_train_0111", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name top 10 companies from the Fortune 500 list in 2022"}
+{"id": "general_train_0024", "type": "general", "source": "dolly", "category": "classification", "prompt": "I've started doing individual training to get fit and now I'd like to learn a team sport, which of these are team sports? hockey, yoga, baseball, basketball, netball, running, handball, weightlifting, and ballet."}
+{"id": "general_train_0317", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are 3 things to consider when picking a mountain to ski at?"}
+{"id": "general_train_0384", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is software craftsmanship"}
+{"id": "general_train_0220", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some modes of transportation I can use to travel downtown?"}
+{"id": "general_train_0034", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the different kinds of rock climbing?"}
+{"id": "general_train_0889", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following numbers are odd and which are even: 1, 35, 72, 64, 103, 29, 16, 41, 22"}
+{"id": "general_train_0544", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the next big thing after cloud computing ?"}
+{"id": "general_train_0582", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of the eight planets in our solar system have moons and which do not. Classify the planets into 'No Moon', 'One Moon', and 'Multiple Moons'. The planets are: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune."}
+{"id": "general_train_0822", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of sports talk shows to watch while I make dinner."}
+{"id": "general_train_0734", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which dragon in Game of Thrones was reanimated as a wight?"}
+{"id": "general_train_0972", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How to sell?"}
+{"id": "general_train_0118", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who invented cement that could be set underwater?"}
+{"id": "general_train_0021", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Name at least four different types of freshwater waterways"}
+{"id": "general_train_0577", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these games are traditionally considered to be board games, and which are card games? Monopoly, Trivial Pursuit, Poker, Snap, Chess, Backgammon, Bridge and Scrabble."}
+{"id": "general_train_0445", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are some good techniques for cooking a steak?"}
+{"id": "general_train_0756", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What city in Mexico is often referred to as San Pancho?"}
+{"id": "general_train_0984", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why questions boost creativity during brainstorming sessions"}
+{"id": "general_train_0871", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why it's important to keep positive"}
+{"id": "general_train_0471", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is deep dish pizza?"}
+{"id": "general_train_0946", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the most popular sports in the United States of America?"}
+{"id": "general_train_0786", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "In which European city would you find Orly airport?"}
+{"id": "general_train_0717", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Explain different pizza styles"}
+{"id": "general_train_0237", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is the manatee an endangered species?"}
+{"id": "general_train_0728", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the capital city of Croatia?"}
+{"id": "general_train_0194", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Which months have 30 days?"}
+{"id": "general_train_0708", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Whip, Waldzither"}
+{"id": "general_train_0092", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How do Nietzsche and Haraway critique the concept of scientific knowledge and its pursuit of objectivity? How do they use the ideas of \"the god-trick\" and \"pride\" to explain the faults in scientific discoveries?"}
+{"id": "general_train_0920", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where is the band Portugal. The Man originally from?"}
+{"id": "general_train_0082", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is cholesterol and bad cholesterol and why would I want to reduce my levels?"}
+{"id": "general_train_0670", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is it like living in Chicago, Illinois?"}
+{"id": "general_train_0074", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Q: What treatments are available in the U.S. to treat COVID-19?"}
+{"id": "general_train_0282", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some common types of snake plants?"}
+{"id": "general_train_0774", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many episodes of the first season of Game of Thrones did Daniel Minahan direct?"}
+{"id": "general_train_0459", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "If Phil has three siblings, Margaret, Janis, and Louis then what are all are the names of Phil’s mother’s children?"}
+{"id": "general_train_0467", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which Gene in the body is responsible for a persons height"}
+{"id": "general_train_0843", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What kind of plant is the Besleria modica"}
+{"id": "general_train_0970", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of these as a red fruit or an orange fruit: strawberry, cherry, orange, kumquat, tangerine, raspberry"}
+{"id": "general_train_0262", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the lead singer of Korn?"}
+{"id": "general_train_0895", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of Germany's five most recent chancellors, along with the years they were in office."}
+{"id": "general_train_0294", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Triccaballacca, Sitar"}
+{"id": "general_train_0684", "type": "general", "source": "dolly", "category": "classification", "prompt": "What type of animal was: Hobbes, Snoopy, Garfield, and Dumbo."}
+{"id": "general_train_0699", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Hoki or Loki"}
+{"id": "general_train_0983", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the most airplanes to learn how to fly?"}
+{"id": "general_train_0727", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What's so special about the Nissan GT-R?"}
+{"id": "general_train_0193", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the best way to lose weight?"}
+{"id": "general_train_0942", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who won the FIFA World Cup 2014?"}
+{"id": "general_train_0298", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the law of sines?"}
+{"id": "general_train_0373", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the most popular tropical travel destinations for people on the east coast of the United States?"}
+{"id": "general_train_0813", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Marimba, Hummel"}
+{"id": "general_train_0142", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What event triggered the start of WWI?"}
+{"id": "general_train_0258", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who are co-founders of Google?"}
+{"id": "general_train_0663", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some countries I could go backpacking in if I want to see the Alps?"}
+{"id": "general_train_0309", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which gameshow host is a vegetarian?"}
+{"id": "general_train_0089", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "If I have a dollar, two nickels and a quarter, how much money in total do I have. Please respond with numbers and the dollar sign only, no words."}
+{"id": "general_train_0306", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a flat earther and is it possible for the world to be flat?"}
+{"id": "general_train_0402", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What country has the highest life expectancy?"}
+{"id": "general_train_0722", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which Bond girl guest starred on the TV show Game of Thrones?"}
+{"id": "general_train_0113", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name three famous movies about sports."}
+{"id": "general_train_0921", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of these as extinct, not extinct, or neither: Mythosaur, Triceratops, Dumbo Octopus, Dodo, Tiger, Lion turtle, Megalodon, Dire wolf, Pegasus, Seahorse"}
+{"id": "general_train_0327", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Im considering buying a boat?  How do I decide which boat meets my needs?"}
+{"id": "general_train_0608", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How has Kyle Shanahan faired while coaching the San Francisco 49ers?"}
+{"id": "general_train_0512", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the depth of focus of a camera?"}
+{"id": "general_train_0395", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between a red delicious and a Granny Smith apple?"}
+{"id": "general_train_0014", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Dabakan, Kwitra"}
+{"id": "general_train_0352", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who created the tech company Apple?"}
+{"id": "general_train_0910", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Pickleball?"}
+{"id": "general_train_0751", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What are the benefits of using genetically modified crops in agriculture?"}
+{"id": "general_train_1000", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a motivating note to a friend who wants to lose weight"}
+{"id": "general_train_0448", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Goat or Goatfish"}
+{"id": "general_train_0787", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What NBA team has the most championships in the modern era? The modern era is defined as post NBA/ABA league merger, 24 second clock and three-point basket."}
+{"id": "general_train_0449", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name five states in the USA that don't touch the ocean."}
+{"id": "general_train_0901", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give a list of reasons I should get a dog."}
+{"id": "general_train_0648", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me the top 5 golf equipment company names."}
+{"id": "general_train_0637", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the most produced airplane in history."}
+{"id": "general_train_0721", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why is a higher interest rate on my home worse?"}
+{"id": "general_train_0138", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which car manufacturer is Japanese or American: Isuzu, Cadillac"}
+{"id": "general_train_0276", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do UK telephone numbers work?"}
+{"id": "general_train_0967", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "While deciding to buy a bicycle, you need to consider few parameters such as age, gender, price, quality, the purpose of buying, type of bicycle/features etc. For ex: if you are a boy of age 24, then you would consider to buy a bicycle with height of 18\" inch, with gear & shocker, etc.\nAnd if you are a girl of age 6 yrs, then you would consider a kid friendly bicycle with good safety features that the kid can ride."}
+{"id": "general_train_0070", "type": "general", "source": "dolly", "category": "classification", "prompt": "The below word pairs are all homonyms. Identify which ones are homographs, homophones, or both:\n\nPresent/Present\nSpring/Spring\nFlower/Flour"}
+{"id": "general_train_0180", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What do people mean when they say a meeting could have been an email?"}
+{"id": "general_train_0388", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do I improve my leadership skills?"}
+{"id": "general_train_0368", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which NFL franchise was ripped away from hits hometown and renamed the Baltimore Ravens?"}
+{"id": "general_train_0938", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some examples of frequently purchased essential oils?"}
+{"id": "general_train_0641", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these Pokemon are ice or rock types: Vulpix, Dewgong, Cloyster, Geodude, Golem, Onix"}
+{"id": "general_train_0909", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was the prime minister of Spain when Spain joined NATO?"}
+{"id": "general_train_0834", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was Yogi Bear named after?"}
+{"id": "general_train_0535", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was the quarterback for the Denver Broncos when they won their first Super Bowl and what was his number?"}
+{"id": "general_train_0888", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Name five countries in the Southern Hemisphere"}
+{"id": "general_train_0796", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Which are the top 3 countries I should visit in South East Asia or ASEAN?"}
+{"id": "general_train_0079", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "When I ski, at the end of the turn, I'm not able to get good grip at the end of the turn and the tail washout, why does this happen?"}
+{"id": "general_train_0443", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What does HIPAA stand for?"}
+{"id": "general_train_0343", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was the first woman to have four country albums reach No. 1 on the Billboard 200?"}
+{"id": "general_train_0423", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me some ideas on how to grow tomatoes in my back yard."}
+{"id": "general_train_0682", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Auburn Ski Club?"}
+{"id": "general_train_0045", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me if these teams are in or out of the NBA Playoffs for this year, Orlando Magic, Detroit Pistons, Boston Celtics, Dallas Mavericks, and Phoenix Suns"}
+{"id": "general_train_0212", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is the saying \"An Apple a Day Keeos the Doctor Away\" Factually correct?"}
+{"id": "general_train_0296", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Which drum kit should I buy?"}
+{"id": "general_train_0136", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Think of some family rules to promote a healthy family relationship"}
+{"id": "general_train_0259", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Blenny or Benny"}
+{"id": "general_train_0030", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Let’s solve the following math problem. Each rabbit has 4 feets and each duck has 2 feets. If there are in total 25 heads and 88 feets, how many rabbits and how many ducks are there?"}
+{"id": "general_train_0279", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of these foods is spicy: jalapeño, apple, five-alarm chili, marshmallow, tabasco, wasabi"}
+{"id": "general_train_0954", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a leave letter to your teacher."}
+{"id": "general_train_0426", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Can I feed table food to dogs?"}
+{"id": "general_train_0026", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who is the best golfer to ever play the game?"}
+{"id": "general_train_0396", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these items are helpful for starting a fire? Matches, kindling, banana, newspaper, water, plastic bath toy, a zippo, wet grass, thin dry stick, and liquid charcoal lighter."}
+{"id": "general_train_0029", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which Targaryen conquered Westeros?"}
+{"id": "general_train_0671", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Think of 3 shades of dark red that I could use to describe a rug"}
+{"id": "general_train_0365", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a type of plant cell or a type of blood cell: parenchymal, sclerenchymal, monocytes, neutrophils, basophils, erythrocytes, collenchymal, platelets, eosinophils."}
+{"id": "general_train_0660", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Slenthem, Scheiholt"}
+{"id": "general_train_0481", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is ABAP?"}
+{"id": "general_train_0148", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Tell me about cockney rhyming slang"}
+{"id": "general_train_0622", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the 6th player in Women's NCAA D-I Basketball to score 1,000 points in a single season?"}
+{"id": "general_train_0401", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these are the names of presidents or movie stars: George Washington, Barack Obama, Brad Pitt, George Clooney, Matt Damon"}
+{"id": "general_train_0630", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Visual Studio Code?"}
+{"id": "general_train_0206", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize these exercises as either upper body or lower body exercises: squat, bench press, strict press, deadlift, barbell row, dumbbell curls, pull-ups, chin-ups, leg extensions, leg curls, calve raises, wall sits, plank."}
+{"id": "general_train_0438", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who wrote the book \"The 7 Habits of Highly Effective Families\" ?"}
+{"id": "general_train_0619", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who are the best wide receivers on the San Francisco 49ers?"}
+{"id": "general_train_0739", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Plan a weekend long vacation to Madrid, and mention multiple specific places you would visit and how you would travel in the city"}
+{"id": "general_train_0867", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "I am going to Stockholm over the weekend, what should I do? I love going to museums and being in nature!"}
+{"id": "general_train_0452", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Do all dog breeds have long tails?"}
+{"id": "general_train_0291", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are some of the benefits of learning flute as a child"}
+{"id": "general_train_0458", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who are the children of Ned and Catelyn Stark?"}
+{"id": "general_train_0861", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize the days of the week between weekdays and weekend.\nSunday, Monday, Tuesday, Wednesday, Thursday, Friday, Saturday"}
+{"id": "general_train_0826", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name the Hindi novel that has become the 1st novel to win the International Booker Prize"}
+{"id": "general_train_0842", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name three different bug type Pokemon."}
+{"id": "general_train_0925", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the futures?"}
+{"id": "general_train_0806", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How do I wire an electrical outlet?"}
+{"id": "general_train_0689", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which one does not fit with the group:  Blue, Green, White, Yellow"}
+{"id": "general_train_0357", "type": "general", "source": "dolly", "category": "classification", "prompt": "Find the bird in this list: Arctic skua, Monkey, Lily"}
+{"id": "general_train_0955", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the movies based on the protagonist hero who acted in them.\nChak De! India , Kuch Kuch Hota Hai, Om Shanti Om, Dangal, Sultan, Dabangg"}
+{"id": "general_train_0768", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the ways you can use Zoom?"}
+{"id": "general_train_0054", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Whose period was known as the Golden Age of Rome?"}
+{"id": "general_train_0518", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the most interesting moons in our solar system"}
+{"id": "general_train_0271", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What does it take to become an airplane pilot in the USA?"}
+{"id": "general_train_0374", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "what are the best tips for parenting?"}
+{"id": "general_train_0598", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between Football and Futsal?"}
+{"id": "general_train_0036", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Monty Hall problem?"}
+{"id": "general_train_0385", "type": "general", "source": "dolly", "category": "classification", "prompt": "Separate the currencies from the other units of measure in the following list: United States Dollar, Canadian Dollar, Chinese Yuan, Japanese Yen, Swiss Franc, centimeter, inch, Mexican Peso, mile, kilometer, foot, liter, gallon, Russian Ruble, Singapore Dollar, Chilean Peso, Norwegian Krone, stone."}
+{"id": "general_train_0169", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The final of Duleep Trophy was held in"}
+{"id": "general_train_0386", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Angelo Scicilano better know as who"}
+{"id": "general_train_0887", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Escolar or Escobar"}
+{"id": "general_train_0109", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of Premier League winners in the last 5 years with corresponding points."}
+{"id": "general_train_0063", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are deciduous trees?\n\nAbies concolor\nAcer rubrum\nAcer saccharinum\nCornus florida\nGleditsia triacanthos\nPicea glauca\npicea pungens\nPicea abies\nPinus strobus\nQuercus rubra"}
+{"id": "general_train_0308", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What's it like to live in the belly of a whale?"}
+{"id": "general_train_0771", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "How to start a side hustle"}
+{"id": "general_train_0285", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are Flos"}
+{"id": "general_train_0010", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the best movie of all time"}
+{"id": "general_train_0691", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the fastest or speediest animal?"}
+{"id": "general_train_0514", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is skiing a great sport?"}
+{"id": "general_train_0932", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me what are these visual charts appropriate for? \n\nChoropleth map, heatmap, scatter plot\nDensity plot, horizon chart, line chart,  Geographic heatmap , Bar chart"}
+{"id": "general_train_0969", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a journal entry from the pandemic."}
+{"id": "general_train_0421", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List some capital cities that begin with the letter S."}
+{"id": "general_train_0076", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do Americans feel so strongly about gun control?"}
+{"id": "general_train_0243", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who would be your starting five on your current NBA team?"}
+{"id": "general_train_0102", "type": "general", "source": "dolly", "category": "classification", "prompt": "Whats are the 5 best places to visit in late spring months like May?"}
+{"id": "general_train_0675", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these Disney cartoons were remade as a live action movie? Lion King, Toy Story, Aladdin, Jungle Book, Fox and the Hound, Shrek"}
+{"id": "general_train_0795", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many plastic beads does it take to fill a ceramic duck?"}
+{"id": "general_train_0389", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the smallest country in the world?"}
+{"id": "general_train_0166", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the National League and American League in Major League Baseball?"}
+{"id": "general_train_0647", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of things I can do with a bunch of extra money."}
+{"id": "general_train_0293", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many letters there are in the hebrew language"}
+{"id": "general_train_0547", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When was scala created?"}
+{"id": "general_train_0366", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Which states make up the Pacific Northwest?"}
+{"id": "general_train_0908", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is sleep training your baby important?"}
+{"id": "general_train_0846", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why do people enjoy surfing"}
+{"id": "general_train_0134", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Can artificial intelligence and large language models replace software engineers?"}
+{"id": "general_train_0353", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Which city is the best to relocate in Texas"}
+{"id": "general_train_0032", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who explored New World?"}
+{"id": "general_train_0662", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Give me the list of books related with the series 'The Lord of the Rings', in order of publication"}
+{"id": "general_train_0673", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "As per WHO Marburg Virus Disease(MVD) is a severe often fatal haemorrhagic fever it was earlier known as"}
+{"id": "general_train_0170", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Shiba Inu (crypto)?"}
+{"id": "general_train_0749", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or woodwind: Gravikord, Heckelphone"}
+{"id": "general_train_0659", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why did my cookies turn out flat?"}
+{"id": "general_train_0150", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are considered functional programming languages and which are not: OCaml, Scala, Python, C, and Java."}
+{"id": "general_train_0511", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me if the following were originally board or computer games: Scrabble, Monopoly, Doom, Counter Strike, Sorry, Super Mario Bros?"}
+{"id": "general_train_0769", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What do you say to someone that is suicidal?"}
+{"id": "general_train_0189", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "To which London club did Mycroft Holmes belong"}
+{"id": "general_train_0163", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What's a good approach to learning a foreign language?"}
+{"id": "general_train_0223", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the most famous tech companies in the world"}
+{"id": "general_train_0397", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write me a thank you note for my high-school teacher"}
+{"id": "general_train_0364", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who were the last 5 Republican presidents?"}
+{"id": "general_train_0668", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write an email to the city of Berkeley requesting a refund for basketball camp because it was boring."}
+{"id": "general_train_0197", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many syllables are in the word cat?"}
+{"id": "general_train_0101", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Dolphin or Dolphin fish"}
+{"id": "general_train_0896", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the best wideangle lens for sony apec camera"}
+{"id": "general_train_0153", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people like sports?"}
+{"id": "general_train_0531", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the best indoor plant?"}
+{"id": "general_train_0236", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of the following clubs are playing American football or soccer? Inter Milan, Juventus, Barcelona, New York Jets, Seattle Sounders, Seattle Seahawks, LA Galaxy."}
+{"id": "general_train_0465", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What cocktail contributed to the rise of vodka in America?"}
+{"id": "general_train_0719", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many professions did John Dassow have"}
+{"id": "general_train_0656", "type": "general", "source": "dolly", "category": "classification", "prompt": "Choose the word which is different from the rest:  Trigger, Muzzle, Pallete, Barrel, Bullet"}
+{"id": "general_train_0344", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What component do you need to have to build a PC?"}
+{"id": "general_train_0929", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What are some must-see places in Romania?"}
+{"id": "general_train_0790", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some TV shows that American actor David Duchovny has been in."}
+{"id": "general_train_0651", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "From the passage provided, extract the net retention rate using the format: NRR {x%}\n\nProduct revenue of $555.3 million in the fourth quarter, representing 54% year-over-year growth\nRemaining performance obligations of $3.7 billion, representing 38% year-over-year growth\n7,828 total customers\nNet revenue retention rate of 158%\n330 customers with trailing 12-month product revenue greater than $1 million\nAuthorized a $2.0 billion stock repurchase program"}
+{"id": "general_train_0218", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many musicians performed in the world's largest rock band?"}
+{"id": "general_train_0504", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What do you think about Lake Tahoe as a destination to rent a cabin either for summer or winter?"}
+{"id": "general_train_0264", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the components of sound reproduction that are important in a home setting?"}
+{"id": "general_train_0738", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Can I learn to ski as an adult?"}
+{"id": "general_train_0503", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the keto diet?   Is it a good way to lose weight?"}
+{"id": "general_train_0758", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the oldest ballpark in Major League Baseball?"}
+{"id": "general_train_0614", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Kendang, Gekkin"}
+{"id": "general_train_0904", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following is a database or Streaming solution? Oracle, Kinesis, Event hub, SQL Server"}
+{"id": "general_train_0263", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is it wrong to split the infinitive?"}
+{"id": "general_train_0479", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the FDA doing to respond to the COVID-19 pandemic?"}
+{"id": "general_train_0071", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How long do I need to work before I retire?"}
+{"id": "general_train_0190", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of popular current artists in the EDM category."}
+{"id": "general_train_0979", "type": "general", "source": "dolly", "category": "classification", "prompt": "When cleaning a house, categorize each of the following as \"useful\" or \"not useful\": Broom, Mop, Vacuum, Sand, Dirt, Dust Pan, Food"}
+{"id": "general_train_0017", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people like the Grateful Dead?"}
+{"id": "general_train_0221", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What makes trees and plants green?"}
+{"id": "general_train_0485", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is cross-country skiing?"}
+{"id": "general_train_0355", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the state flower of California?"}
+{"id": "general_train_0154", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the boroughs of New York City?"}
+{"id": "general_train_0856", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where can I see the remnants of a meteor strike on earth?"}
+{"id": "general_train_0569", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "My parents are staying with me this weekend. What should I do with them?"}
+{"id": "general_train_0903", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How can I reduce my carbon footprint?"}
+{"id": "general_train_0753", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either ski gear or swim gear: fins, pull buoy, bib, bindings, gloves, kickboard, neck gator, boots, and parka."}
+{"id": "general_train_0213", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the most played popular and most played instrument in the world?"}
+{"id": "general_train_0454", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is it so difficult to make every free throw in basketball?"}
+{"id": "general_train_0022", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the main components of AWS Kinesis?"}
+{"id": "general_train_0500", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many time zones does Alaska have?"}
+{"id": "general_train_0398", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which season is associated with each of these items: flowers, snowflakes, leaves falling, beaches"}
+{"id": "general_train_0302", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the benefits of working with a coach?"}
+{"id": "general_train_0915", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Describe a plan for training to compete in a long distance gravel cycling event, including nutrition, preparation, and recovery requirements. Your plan should include a timeline and be relevant to someone who works a full time job."}
+{"id": "general_train_0083", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Slit drum, Lute"}
+{"id": "general_train_0527", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is 99% a good grade on an essay?"}
+{"id": "general_train_0607", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these are capitals of states in USA: Richmond, San Diego, San Francisco, Sacramento, New orleans, New York, Seattle, Carson City, Portland, Jamaica City, Salem, San louis obispo, Trenton, Bellevue, Redmond, Renton, Kirkland"}
+{"id": "general_train_0126", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is bicycling and why would someone do it?  Is bicycling healthy and joyful or is it painful and a waste of time?  How many bicycles should you have?  Which part of the world do you find the most people bicycling?"}
+{"id": "general_train_0715", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where does Nick work on the show the New Girl"}
+{"id": "general_train_0440", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How long does it take to golf 18 holes?"}
+{"id": "general_train_0429", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between a refractor telescope and a reflector telescope?"}
+{"id": "general_train_0560", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which characters belong to DC or Marvel Universe? Electro, Black Lightning"}
+{"id": "general_train_0179", "type": "general", "source": "dolly", "category": "classification", "prompt": "Are platypuses mammals or oviparous?"}
+{"id": "general_train_0858", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some great progressive rock bands?"}
+{"id": "general_train_0743", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are not noble gases: helium, sodium, neon, oxygen, argon, hydrogen, calcium, magnesium, lithium, boron, krypton, nitrogen, xenon, aluminium, radon."}
+{"id": "general_train_0434", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why does my dog dig in the furniture?"}
+{"id": "general_train_0474", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "International Booker Prize 2021 was given to"}
+{"id": "general_train_0031", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What's the difference between a knot, a hitch and a bend?"}
+{"id": "general_train_0747", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What state makes the best BBQ?"}
+{"id": "general_train_0543", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some popular American beer brands."}
+{"id": "general_train_0196", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why is LaSalle Street in Chicago important?"}
+{"id": "general_train_0490", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Sea Hear Now"}
+{"id": "general_train_0849", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How should I go about meeting a romantic life partner?"}
+{"id": "general_train_0916", "type": "general", "source": "dolly", "category": "classification", "prompt": "Is it a gas, liquid, or solid"}
+{"id": "general_train_0802", "type": "general", "source": "dolly", "category": "classification", "prompt": "What rhymes with orange?"}
+{"id": "general_train_0726", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a mitochondrial matrix?"}
+{"id": "general_train_0065", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Do you know how many episodes of Game of Thrones are there?"}
+{"id": "general_train_0585", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me five tips for practicing a speech."}
+{"id": "general_train_0678", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are magical creatures?"}
+{"id": "general_train_0851", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Where are brook trout found?"}
+{"id": "general_train_0502", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some of the major food allergens in the USA?"}
+{"id": "general_train_0639", "type": "general", "source": "dolly", "category": "classification", "prompt": "Can you tell me the root of these language? Hebrew. English, Spanish, Portuguese, Romanian, Arabic, Farsi,  Italian"}
+{"id": "general_train_0580", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When was the first newspaper published in the United States?"}
+{"id": "general_train_0339", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What basic tools should I keep around the house?"}
+{"id": "general_train_0091", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Can I copy my Delta Lake table to another location?"}
+{"id": "general_train_0436", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When was the Victorian Football League renamed to the Australian Football League?"}
+{"id": "general_train_0049", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who directed the most episodes of season seven of Game of Thrones?"}
+{"id": "general_train_0480", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How did Caesar come to power in Rome?"}
+{"id": "general_train_0391", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why is Peter Pan usually portrayed by a female on stage performances (not movies)?"}
+{"id": "general_train_0586", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are pajamas?"}
+{"id": "general_train_0943", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is A State of Trance?"}
+{"id": "general_train_0623", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a short story that demonstrates the difference between coaching and mentorship"}
+{"id": "general_train_0797", "type": "general", "source": "dolly", "category": "classification", "prompt": "Is this a list of universities or companies: Alphabet, Microsoft, Dell, John Deere, and JP Morgan Chase?"}
+{"id": "general_train_0579", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a story with the theme \"Be wise when you speak.\""}
+{"id": "general_train_0882", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bullet list of five different European languages"}
+{"id": "general_train_0930", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Fortran?"}
+{"id": "general_train_0507", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a short story about an inn staffed by bears, birds, and sea creatures. The story should include details about the staff and the activities that the inn offers."}
+{"id": "general_train_0872", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these are European countries or names of bands: Spain, France, Norway, the Czech Republic, Denmark, Portugal, Brazil, South Africa, Canada, China, Orca, Gorillas, Camel, Bee Gees, Coldplay, Green Day, Lamb of God, Maroon 5, Pink Floyd"}
+{"id": "general_train_0655", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What were the last ten states to enter the union of the United States?"}
+{"id": "general_train_0499", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of best places to take vacation."}
+{"id": "general_train_0359", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Kamba Ramayanam was written by"}
+{"id": "general_train_0267", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List some cool places to go visit when you go to Prescott, AZ"}
+{"id": "general_train_0495", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each score as \"Under Par\" or \"Over Par\" in golf: Eagle, Bogey, Double Eagle, Hole in One, Triple Bogey, Birdie"}
+{"id": "general_train_0784", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What kind of method is Transfer printing"}
+{"id": "general_train_0595", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some of the top soccer players"}
+{"id": "general_train_0810", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the movie \"Everything Everywhere All at Once\" about?"}
+{"id": "general_train_0051", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "5 most unusual ways to use screwdriver"}
+{"id": "general_train_0759", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "My chickens keep getting eaten by foxes. What should I do?"}
+{"id": "general_train_0232", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is tap water safe to drink in Japan?"}
+{"id": "general_train_0288", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Robin Williams dressed in drag for which 1993 film"}
+{"id": "general_train_0528", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was Nikola Tesla?"}
+{"id": "general_train_0578", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of popular DTC brands"}
+{"id": "general_train_0277", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why there is no infant rice cereal in the market now?"}
+{"id": "general_train_0122", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of the following movies are intended for adult or child audiences: The Godfather, Monsters Inc, Scream, When Harry Met Sally, Frozen II, E.T."}
+{"id": "general_train_0918", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Haven't you always believed that Earth is flat?"}
+{"id": "general_train_0718", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which car manufacturer is British or American: Vauxhall, Tesla"}
+{"id": "general_train_0238", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who created the first chocolate bar?"}
+{"id": "general_train_0545", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name all of the NBA Championship teams in history."}
+{"id": "general_train_0853", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is OEE in manufacturing?"}
+{"id": "general_train_0626", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is Gillian Anderson an English actress?"}
+{"id": "general_train_0945", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Tell a child a story about a dinosaur who plays baseball but has to take a break due to an injury"}
+{"id": "general_train_0653", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Can I stream data directly into and from Delta tables?"}
+{"id": "general_train_0145", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the heir to the throne in England."}
+{"id": "general_train_0606", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Give me the list of 'The Lord of the Rings' movie series by Peter Jackson director. Ordered chronologically by the events happening in the series."}
+{"id": "general_train_0408", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who created the game of basketball?"}
+{"id": "general_train_0875", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each country as \"African\" or \"European\": Nigeria, Rwanda, Portugal, Romania, Ghana, Ukraine"}
+{"id": "general_train_0286", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a manifesto for the \"Be IRL\" movement. The movement advocates being present to your surroundings and fellow humans, vs being immersed in the virtual world created by our smartphones."}
+{"id": "general_train_0424", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do cooks use kosher salt?"}
+{"id": "general_train_0095", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "which country has the least diverse food?"}
+{"id": "general_train_0462", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When was the first Academy Awards?"}
+{"id": "general_train_0067", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The former Chairman of Tata Sons died in road accident  en route  from where?"}
+{"id": "general_train_0204", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How is data engineering different from data science?"}
+{"id": "general_train_0821", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do Jewish holidays begin at sunset the night before?"}
+{"id": "general_train_0978", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the terminal outbound station of the D line in the Boston MBTA?"}
+{"id": "general_train_0693", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Culture Against Man"}
+{"id": "general_train_0494", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "what is the sunniest state in the US?"}
+{"id": "general_train_0594", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is GitHub Actions are free?"}
+{"id": "general_train_0506", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some of the major battles in the US Civil War."}
+{"id": "general_train_0602", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify which teams are in the NHL or NBA: Detroit Red Wings, Detroit Pistons, Milwaukee Bucks, Cleveland Cavaliers, Columbus Blue Jackets, Chicago Bulls, Chicago Blackhawks"}
+{"id": "general_train_0509", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a homonym?"}
+{"id": "general_train_0836", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is SMTP?"}
+{"id": "general_train_0319", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Road Trip to Vegas via Death Valley, example guide"}
+{"id": "general_train_0149", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What medicine is inside of an EpiPen?"}
+{"id": "general_train_0261", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below devices based on the brand which manufactures them.\niPhone, iPad, MacBook, Pixel watch, Galaxy phone"}
+{"id": "general_train_0084", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Occupation Therapy."}
+{"id": "general_train_0681", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is Gendry's father?"}
+{"id": "general_train_0431", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What links Catalonia, Andalusia, Cantabria, Galicia"}
+{"id": "general_train_0587", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is football/soccer called the beautiful game."}
+{"id": "general_train_0303", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether each of these ski resorts are in Colorado or California: Big Bear, Mammoth, North Star, Vail, Aspen, Telluride"}
+{"id": "general_train_0137", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Gandingan, Psaltery"}
+{"id": "general_train_0539", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the top 5 rock bands of all time?"}
+{"id": "general_train_0839", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is a typical Humpback Whale migration pattern"}
+{"id": "general_train_0161", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is it possible to build a society that runs completely on socialism without any capitalism elements?"}
+{"id": "general_train_0129", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a good Indian restaurant in Redmond, WA"}
+{"id": "general_train_0011", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize the below in terms of Red wine or white wine.\nCabernet Sauvignon, Merlot, Shiraz, Pinot Noir, Malbec, Zinfandel, Grenache, Sangiovese, Chardonnay, Sauvignon Blanc, Riesling, Chenin Blanc, Pinot Gris (or Pinot Grigio), Semillon, Viognier, Torrontes, Albariño, Gewurztraminer."}
+{"id": "general_train_0555", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is so good about Japan?"}
+{"id": "general_train_0917", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "When do grasshoppers become locusts?"}
+{"id": "general_train_0860", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Make a bullet list of 5 gifts you can give someone for Valentine's Day"}
+{"id": "general_train_0225", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the top five most followed Instagram profiles, along with their number of followers."}
+{"id": "general_train_0650", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these are mammals or reptiles: dog, crocodile, cat, lizard, snake, tiger, lion, turtle."}
+{"id": "general_train_0665", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is Big Data?"}
+{"id": "general_train_0044", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these is edible or not edible:\n1. Banana\n2. Laptop\n3. Marmite\n4. Tape\n5. Mushroom\n6. Pizza"}
+{"id": "general_train_0604", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Where do bears live?"}
+{"id": "general_train_0958", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is John D. Rockefeller?"}
+{"id": "general_train_0948", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Football a popular spectator sport?"}
+{"id": "general_train_0690", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these operation systems are open-source of proprietary; Ubuntu, iOS , Debian, Fedora, CentOS, macOS, Open Suse, Windows"}
+{"id": "general_train_0884", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The highest civilian honour of Ladakh dPalr Ngam Duston was given to"}
+{"id": "general_train_0812", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is Robert Kiyosaki?"}
+{"id": "general_train_0566", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between American Football and European Football?"}
+{"id": "general_train_0415", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the great synth-pop artists and a song for each that I might not have heard."}
+{"id": "general_train_0073", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Does Arizona use Daylight Savings?"}
+{"id": "general_train_0230", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Apache Hive?"}
+{"id": "general_train_0250", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is molecular biology?"}
+{"id": "general_train_0498", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following items are for little kids? \ntoy, car, airplane, diaper, sippy cup, computer, lighter, onesie, and microwave."}
+{"id": "general_train_0995", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why isn't Puerto Rico a US state?"}
+{"id": "general_train_0497", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why democracy doesn't works and in old times we had autocracy?"}
+{"id": "general_train_0845", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which one of the following countries are in the European Union: The Netherlands, Switzerland, Germany, Finland, the United Kingdom, Italy, Luxembourg, Turkey, Australia, Vietnam, Canada."}
+{"id": "general_train_0124", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a brief about your recent vacation"}
+{"id": "general_train_0332", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the English Premier League?"}
+{"id": "general_train_0899", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a sight-reading contest?"}
+{"id": "general_train_0869", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is L-AP4"}
+{"id": "general_train_0475", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which animal species is alive or extinct: Thylacosmilus, Swift Fox"}
+{"id": "general_train_0686", "type": "general", "source": "dolly", "category": "classification", "prompt": "What type of movie is Nope?"}
+{"id": "general_train_0227", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Are Air Fryers safe to use?"}
+{"id": "general_train_0791", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Suggest some brass instruments I can learn if I want to play in an orchestra?"}
+{"id": "general_train_0894", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What is mitosis"}
+{"id": "general_train_0493", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do I open a bank account?"}
+{"id": "general_train_0610", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as cylindrical or spherical: Earth, baseball, pipe, tube, soda can, basketball"}
+{"id": "general_train_0725", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Explain the black and white smoke during the Pope election"}
+{"id": "general_train_0590", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which car manufacturer is French or American: Aixam, Buick"}
+{"id": "general_train_0478", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why can we only see one side of the Moon?"}
+{"id": "general_train_0808", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "what is the most talented NBA basketball team of all time?"}
+{"id": "general_train_0175", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why is wine country in Northern California a great place to travel?"}
+{"id": "general_train_0997", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Explain how new technologies, like LLMs and ChatGPT, may revolutionize Application Programming Interfaces (APIs) in the future. Provide an example of how these APIs might work."}
+{"id": "general_train_0234", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the two professional  football teams in Chicago?"}
+{"id": "general_train_0576", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the main difference between ORC and Parquet?"}
+{"id": "general_train_0407", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some of the top places to visit in Switzerland?"}
+{"id": "general_train_0805", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was responsible for creating Skynet?"}
+{"id": "general_train_0873", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many World Series have the Detroit Tigers won?"}
+{"id": "general_train_0012", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Best place to visit for a day from Bangalore"}
+{"id": "general_train_0815", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the most popular implementations of Kafka?"}
+{"id": "general_train_0256", "type": "general", "source": "dolly", "category": "classification", "prompt": "I’m walking to work and I’d like to carry helpful things in my backpack for a big presentation. Which of these should I pack: rotary telephone, eighty inch monitor, laptop,  notepad, beer keg, pen."}
+{"id": "general_train_0991", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are typical ingredients that go into a banana split sundae: oranges, bananas, ice cream, banana bread, maraschino cherries, pickles, whipped cream, chopped nuts, chopped apples, moon shoes"}
+{"id": "general_train_0883", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the largest city in the South Hemisphere?"}
+{"id": "general_train_0439", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of some underrated countries I've never travelled to."}
+{"id": "general_train_0716", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some landlocked states?"}
+{"id": "general_train_0394", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the fifty United States in alphabetical order, as of 2023?"}
+{"id": "general_train_0568", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "is sales a great career"}
+{"id": "general_train_0362", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The Award Palme d’or was given to whom?"}
+{"id": "general_train_0620", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name four Ivy League schools."}
+{"id": "general_train_0435", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as a penalty or scoring play in football: touchdown, holding, offsides, safety, field goal, false start"}
+{"id": "general_train_0855", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some uses for a buff?"}
+{"id": "general_train_0059", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What are some of the things to know about New York City?"}
+{"id": "general_train_0127", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are some top  things to do in Amsterdam?"}
+{"id": "general_train_0380", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some examples of countries to visit for an amazing culinary experience?"}
+{"id": "general_train_0168", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write me a message to send to a candidate recently admitted to business school from a second year MBA"}
+{"id": "general_train_0173", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is genomic medicine?"}
+{"id": "general_train_0733", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which characters belong to DC or Marvel Universe? Harvey Dent, Wilson Fisk"}
+{"id": "general_train_0857", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Give me a simpler way to tell someone that Layli and Majnun is Persian literature that borrows storytelling techniques from Varqeh and Golshah, Orwa wa Afra, Vameq and Ozra, Metiochus and Parthenope, and Vis and Ramin."}
+{"id": "general_train_0299", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which car manufacturer is British or American: Rolls-Royce, Ford"}
+{"id": "general_train_0310", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Are there any eco-friendly alternatives to cremation?"}
+{"id": "general_train_0552", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some masterpieces of Russian Literature"}
+{"id": "general_train_0804", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What should I get for my friends who love to cook?"}
+{"id": "general_train_0473", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a few paragraphs to describe the benefits of living in Arizona versus California"}
+{"id": "general_train_0976", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is an acoholic?"}
+{"id": "general_train_0162", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is gortext?"}
+{"id": "general_train_0356", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Which of the following animals are marine mammals: Human, Dog, Bonobos, Cat, Bats, Whale shark, Bears, Orangutans, Great white shark, Lion, Ocean sunfish, Koala, Cheetah, Beluga sturgeon, Orca, Gorillas, Camel, Hamsters, Lemurs, Blue whale, Chimpanzee"}
+{"id": "general_train_0239", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is freedom?"}
+{"id": "general_train_0254", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Mullet or Afro"}
+{"id": "general_train_0926", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why Bengali language is famous"}
+{"id": "general_train_0093", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these are dog and which are birds: Phoenix, Siberian Husky, Alaskan Malamute, Hawk, Border Collie, Labrador,  Araucana"}
+{"id": "general_train_0596", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are steps to become a US citizen?"}
+{"id": "general_train_0155", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What Is The Tesla Model Y’s Charger Type?"}
+{"id": "general_train_0444", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What does a reverse osmosis filter do?"}
+{"id": "general_train_0387", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How can I make my bike more aerodynamic?"}
+{"id": "general_train_0643", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following whether they help or hurt vision: glasses, binoculars, blindfold, sleep mask, telescope"}
+{"id": "general_train_0052", "type": "general", "source": "dolly", "category": "classification", "prompt": "Rank these transportation mode with respect to their CO2 impact from largest to smallest: train, plane, car"}
+{"id": "general_train_0605", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the name of the gruff and tough female Viper pilot on the 2003 reboot of \"Battlestar Galactica\"?"}
+{"id": "general_train_0964", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Help plan a first date in San Francisco"}
+{"id": "general_train_0226", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which NFL team has the most Super Bowl championship wins?"}
+{"id": "general_train_0794", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name the top scorer in NBA history."}
+{"id": "general_train_0107", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Explain in few words how traditional exploratory data analysis (in statistics) is different from machine learning?"}
+{"id": "general_train_0121", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Let's think of a two different methods to learn how to skateboard"}
+{"id": "general_train_0737", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following countries as Middle Eastern or Central American: Afghanistan, Iraq, Syria, Nicaragua, Honduras, El Salvador"}
+{"id": "general_train_0348", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Provide a number of different ways that someone can decorate a party."}
+{"id": "general_train_0307", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are considered hobbies: painting, hiking, rock climbing, peapod, bears, horse riding, chess, emails, clogs, board games, button, sewing, water bottle, keyboard, reading, soccer"}
+{"id": "general_train_0382", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many languages are spoken in the country of Nigeria?"}
+{"id": "general_train_0615", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the white rapper that sings 'Thrift Shop'?"}
+{"id": "general_train_0246", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between archaeology and paleontology?"}
+{"id": "general_train_0116", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of these things as either \"Able to fit in a bread box\" or \"Unable to fit in a bread box\": an elephant, a hockey stick, a loaf of bread, an ant, a lightbulb, a ceiling fan, a pair of blue jeans"}
+{"id": "general_train_0695", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "what was the impact on software companies from the revenue standard called 606?"}
+{"id": "general_train_0573", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between a bike and an electric bike"}
+{"id": "general_train_0841", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What kind of Toys should be prepare for a new puppy"}
+{"id": "general_train_0835", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "You have been asked to join the School Health Advisory Council to develop a new policy that focuses on the development of a more sustainable food service. List the steps you would take to develop and implement the new policy. How would you involve staff, families, and children?"}
+{"id": "general_train_0634", "type": "general", "source": "dolly", "category": "classification", "prompt": "On a visit to a movie theater, classify the likelihood of finding each of the following as either 'highly likely', 'likely', 'unlikely' or 'highly unlikely'. popcorn, M&Ms, sushi, salad, pasta."}
+{"id": "general_train_0947", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which country is the best at hockey?"}
+{"id": "general_train_0773", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some ways by which humanity could quickly work to cool down the planet to minimize the effects of global warming?"}
+{"id": "general_train_0273", "type": "general", "source": "dolly", "category": "classification", "prompt": "Who amongst these are from India: Virat Kohli, Roger Federer, Rafael Nadal, \nNovak Djokovic, Serena Williams, Andre Agassi, Sachin Tendulkar, Ricky Ponting, Anil Kumble, Harmanpreet Kaur, Mithali Raj, Sarah Taylor."}
+{"id": "general_train_0432", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Kepyak, Koto"}
+{"id": "general_train_0701", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Where to find the best croissant in San Francisco?"}
+{"id": "general_train_0141", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which episode of season two of Game of Thrones did Alik Sakharov direct?"}
+{"id": "general_train_0086", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is constitution?"}
+{"id": "general_train_0766", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do you potty train your bunny?"}
+{"id": "general_train_0744", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below characters based on whether they are created by Marvel comics or D.C. comics\n Spider-Man, Iron Man, Captain America, Thor, Doctor Strange, Superman, Batman, Wonder Woman, Flash, Aquaman"}
+{"id": "general_train_0340", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "what was the world's first stored-program computer?"}
+{"id": "general_train_0516", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How long did World War 2 last?"}
+{"id": "general_train_0383", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What U.S. President has left the White House to be re-elected again?"}
+{"id": "general_train_0950", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is fly fishing and how is it different from regular fishing?"}
+{"id": "general_train_0764", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some examples of headwear?"}
+{"id": "general_train_0646", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "I am getting married, give me the list of the main tasks I need to do to organise the event."}
+{"id": "general_train_0905", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best way to evaluate the performance of my marketing spend?"}
+{"id": "general_train_0800", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Whats the difference between a CPU and RAM?"}
+{"id": "general_train_0951", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who are the greatest hockey players of all time?"}
+{"id": "general_train_0640", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me exactly 5 characteristics of award winning songs."}
+{"id": "general_train_0775", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Make me a list of the first four Americans who landed on the moon."}
+{"id": "general_train_0702", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize these world leaders as male or female: Angela Merkel, Margaret Thatcher, Ronald Reagan, Vladimir Putin, Mao Tse Tung, Winston Churchill, Queen Elizabeth I"}
+{"id": "general_train_0370", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the difference between a quartz watch and a mechanical watch?"}
+{"id": "general_train_0241", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some good body weight exercises for shoulders?"}
+{"id": "general_train_0295", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why do kids have to take tests in school?"}
+{"id": "general_train_0597", "type": "general", "source": "dolly", "category": "classification", "prompt": "Is a square classified as a rectangle, or is a rectangle classified as a square?"}
+{"id": "general_train_0831", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of the last 5 Super Bowl winning teams"}
+{"id": "general_train_0491", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some ways I can avoid financial failure?"}
+{"id": "general_train_0132", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are six different corporations with orange logos?"}
+{"id": "general_train_0147", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Boga or Bogata"}
+{"id": "general_train_0346", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a mainframe?"}
+{"id": "general_train_0096", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Austin Texas a popular place to live"}
+{"id": "general_train_0526", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How do you make soap?"}
+{"id": "general_train_0354", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the best football team in history?"}
+{"id": "general_train_0591", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which U.S. wine company produces the most wine in the United States?"}
+{"id": "general_train_0824", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether each person is a basketball or hockey player: Lebron James, Steven Stamkos, Victor Hedman, Tyler Johnson, Kobe Bryant, Carmelo Anthony"}
+{"id": "general_train_0313", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is the headquarters of Surrey County Council in Surrey?"}
+{"id": "general_train_0046", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is glass made of"}
+{"id": "general_train_0683", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify the bird from the list: Pendulum, Bewick's swan, Iceberg"}
+{"id": "general_train_0171", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Create a LinkedIn post for sharing the news of an achievement in company."}
+{"id": "general_train_0372", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the key to longevity?"}
+{"id": "general_train_0472", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the distance from the Earth to its moon?"}
+{"id": "general_train_0912", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people like to drink coffee in the morning?"}
+{"id": "general_train_0278", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why should we eat organic food?"}
+{"id": "general_train_0789", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a snowball?"}
+{"id": "general_train_0025", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "where is India?"}
+{"id": "general_train_0692", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of things I can do with my apple iwatch"}
+{"id": "general_train_0470", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the GE Dash 8-32BWH"}
+{"id": "general_train_0188", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which animal is domesticated or wild: Hedgehog, Sea-monkey"}
+{"id": "general_train_0292", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "When did World War II finish?"}
+{"id": "general_train_0844", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Give me three reasons why basketball is so popular."}
+{"id": "general_train_0642", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the Spice Girls nicknames?"}
+{"id": "general_train_0966", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who are some famous classical composers?"}
+{"id": "general_train_0777", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How Long can a Goalkeeper Hold the Ball with his Hands?"}
+{"id": "general_train_0510", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List five words associated with sadness"}
+{"id": "general_train_0603", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as fast or slow: Toyota Supra, Toyota Corolla, Toyota Highlander"}
+{"id": "general_train_0993", "type": "general", "source": "dolly", "category": "classification", "prompt": "I have a list of Herbs and Spices. Please divide this list into those categories: basil, bay leaf, chives, cardamon, cinnamon, fennel, cloves, lemon grass, nutmeg, pepper, oregano, turmeric, parsley, ginger, saffron, vanilla rosemary, cumin, sage, and thyme."}
+{"id": "general_train_0720", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is best Home kit"}
+{"id": "general_train_0411", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Name some fruits that have yellow or orange skin."}
+{"id": "general_train_0114", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is California a great place to live?"}
+{"id": "general_train_0441", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do I not feel good after consuming a lot of chocolates?"}
+{"id": "general_train_0540", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the shapes as having 3, 4, or 5 sides: square, rectangle, pentagon, rhombus, triangle"}
+{"id": "general_train_0892", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Help me understand how I would grow a garden in my backyard"}
+{"id": "general_train_0174", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these people are DJs or singers: David Guetta, Avicii, Rihanna, Beyonce, Martin Garrix, Calvin Harris, Taylor Swift"}
+{"id": "general_train_0326", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Think up a new seasoning blend that will be as popular as \"everything but the bagel\" seasoning."}
+{"id": "general_train_0314", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the deepest ocean?"}
+{"id": "general_train_0740", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is it important to be a listener?"}
+{"id": "general_train_0820", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the best northeast mountain for skiing?"}
+{"id": "general_train_0529", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of food items that I should prepare for American Thanksgiving."}
+{"id": "general_train_0816", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the drawbacks of nuclear fusion?"}
+{"id": "general_train_0106", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the answer to life, the universe, and everything?"}
+{"id": "general_train_0235", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many quarters do you need to have three dollars?"}
+{"id": "general_train_0548", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between oxfords and derbys?"}
+{"id": "general_train_0367", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "You stumble upon a new animal, one the world has never seen. What is it and how did you come up with it's name?"}
+{"id": "general_train_0600", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What do west coast oysters taste like?"}
+{"id": "general_train_0120", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name four colleges in the Boston area."}
+{"id": "general_train_0965", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "In what year was the Oakland Ski Club founded?"}
+{"id": "general_train_0331", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the state capital of Nevada?"}
+{"id": "general_train_0187", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of recommendations to quickly heal from an achilles rupture surgery."}
+{"id": "general_train_0403", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a random bulleted list of ten landlocked countries"}
+{"id": "general_train_0033", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where was the beer Yuengling founded?"}
+{"id": "general_train_0982", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are a couple of good ideas to celebrate a spring birthday for an adult?"}
+{"id": "general_train_0913", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "As a business analyst whats the most efficient way to quickly gain functional knowledge when you join a new company"}
+{"id": "general_train_0008", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the meaning of life?"}
+{"id": "general_train_0505", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below based on whether continent or ocean-\nAsia, Africa, North America, Atlantic, Pacific, Indian, Arctic, South America, Antarctica, Europe, Australia"}
+{"id": "general_train_0244", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some good ice cream toppings that are gross when mixed together?"}
+{"id": "general_train_0181", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How large a cluster can Spark scale to?"}
+{"id": "general_train_0562", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some of the bravolebrities from The Real Housewives of Dubai"}
+{"id": "general_train_0050", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or woodwind: Domra, Xaphoon"}
+{"id": "general_train_0654", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of the 7 wonders of the ancient world:"}
+{"id": "general_train_0924", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the winner of International Booker Prize 2020?"}
+{"id": "general_train_0563", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some players on the Golden State Warriors basketball team."}
+{"id": "general_train_0027", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Was the new deal successful or a failure to solve the problems of the Great Depression?"}
+{"id": "general_train_0265", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How is interest paid on a series I bond?"}
+{"id": "general_train_0664", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the most decorated olympian of all time?"}
+{"id": "general_train_0245", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the best movies that are sequels"}
+{"id": "general_train_0281", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which things are typically hot and which are cold: an icicle, a snowball, lava, a cat, tea, a meat locker, summer on the east coast of the United States, a sauna and a Bikram yoga."}
+{"id": "general_train_0617", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What civilization built temples across the Yucatan peninsula?"}
+{"id": "general_train_0868", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How does meditation help?"}
+{"id": "general_train_0989", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How do you cook a Texas brisket?"}
+{"id": "general_train_0817", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Agent Fox Mulder's badge number?"}
+{"id": "general_train_0019", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a natural hair color or a grocery store bakery brand: Hostess, blonde, brunette, Betty Crocker, Pilsbury, red, black, Entenmann's"}
+{"id": "general_train_0533", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Create a workout to strengthen my upper body"}
+{"id": "general_train_0534", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which episode does Jon Snow concede to Daenerys Targaryen's authority?"}
+{"id": "general_train_0572", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When did Florida become a state?"}
+{"id": "general_train_0341", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best NFL football team of all time?"}
+{"id": "general_train_0748", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why would people prefer cats over dogs?"}
+{"id": "general_train_0730", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Provide a few different ideas for games for 4 adults to play."}
+{"id": "general_train_0501", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the most common types of streets in the United States?"}
+{"id": "general_train_0519", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Provide a few ways that I can find new restaurants near me"}
+{"id": "general_train_0272", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What are the various ways by which one can stay active in the day to help fight obesity?"}
+{"id": "general_train_0300", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When is India's independence day?"}
+{"id": "general_train_0627", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What's the best way to learn something?"}
+{"id": "general_train_0460", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Lummi stick, Timple"}
+{"id": "general_train_0219", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do I calm down a toddler when they are having a tantrum?"}
+{"id": "general_train_0203", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Summarize the pros and cons of working from home"}
+{"id": "general_train_0999", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the current manager of Arsenal Football Club?"}
+{"id": "general_train_0069", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "When is the best time to visit Chicago?"}
+{"id": "general_train_0072", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "How can you answer questions like \"Are certain kinds of storms responsible to drive certain type of disease related group (DRG) admits?\"?"}
+{"id": "general_train_0825", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How do you cook ribs?"}
+{"id": "general_train_0305", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "To which family does the Chasenella belong to"}
+{"id": "general_train_0911", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people believe in God"}
+{"id": "general_train_0928", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What years was the BMW 1M made?"}
+{"id": "general_train_0157", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of the following are dogs: Beagle, Labrador, Siamese, Chihuahua, Parakeet, Persian."}
+{"id": "general_train_0612", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How did Alfred Nobel make his money"}
+{"id": "general_train_0322", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the New Rules for 2022?"}
+{"id": "general_train_0616", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is brackish water and where does it occur?"}
+{"id": "general_train_0638", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the largest land animal in the world?"}
+{"id": "general_train_0214", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me some movie/tv series to learn English"}
+{"id": "general_train_0801", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which famous Dutch dancer was convicted of being a spy for Germany during WW1"}
+{"id": "general_train_0551", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the best Japanese RPGs to try out?"}
+{"id": "general_train_0275", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How much did the United States pay for Alaska when it bought the land from Russia?"}
+{"id": "general_train_0644", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who is the NBA's all team leading scorer?"}
+{"id": "general_train_0735", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a remote control used for?"}
+{"id": "general_train_0399", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the best river cruises for Europe?"}
+{"id": "general_train_0525", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a bird or fish: Black grouse, Blackfish"}
+{"id": "general_train_0599", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the best hand in poker?"}
+{"id": "general_train_0283", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the celebrities based on whether they were born in 1990 or 1991.\nEmma Watson, Jennifer Lawrence, Ed Sheeran, Charlie Puth"}
+{"id": "general_train_0688", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the words of House Marbrand?"}
+{"id": "general_train_0939", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is Paul McIver"}
+{"id": "general_train_0381", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How should I invest my money?"}
+{"id": "general_train_0139", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who are the best hitters in major league baseball I've never seen?"}
+{"id": "general_train_0005", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a facebook post responding to a question about whether public or private school is better"}
+{"id": "general_train_0393", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Name some popular computer games from early this millenia."}
+{"id": "general_train_0973", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What's the differences of the Wing Chun kongfu and the traditional Shaolin Kongfu?"}
+{"id": "general_train_0260", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "In what industries is GIS indispensable?"}
+{"id": "general_train_0330", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some Australian beer brands that have low or no alcohol?"}
+{"id": "general_train_0360", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is a speech language pathologist?"}
+{"id": "general_train_0705", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which episodes of season two of Game of Thrones did David Nutter direct?"}
+{"id": "general_train_0698", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Oz?"}
+{"id": "general_train_0611", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How to evaluate an equation with multiple operations?"}
+{"id": "general_train_0589", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why will the Golden State Warriors win the 2023 NBA Finals?"}
+{"id": "general_train_0632", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the movie The Airzone Solution"}
+{"id": "general_train_0231", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Describe a plan for a road trip across Northern Italy"}
+{"id": "general_train_0182", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which is a species of fish? Puppy or Pupfish"}
+{"id": "general_train_0325", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which animal species is alive or extinct: Puertasaurus, Southern rockhopper penguin"}
+{"id": "general_train_0115", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the top 10 Hollywood movies liked by audiences"}
+{"id": "general_train_0433", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Should generative AI be banned from the classroom ?"}
+{"id": "general_train_0781", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How is chocolate made?"}
+{"id": "general_train_0609", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What type of mouse do you use with a mac"}
+{"id": "general_train_0809", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is gRPC?"}
+{"id": "general_train_0345", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why are cats better than dogs?"}
+{"id": "general_train_0538", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Cassandra database?"}
+{"id": "general_train_0581", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between a hazard and out of bounds on a golf course?"}
+{"id": "general_train_0890", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "List five titles by Stephanie Meyer."}
+{"id": "general_train_0746", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who is the best actor in the world"}
+{"id": "general_train_0001", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the star of the movie Breakfast at Tiffany's?"}
+{"id": "general_train_0165", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "In the series A Song of Ice and Fire, who is the founder of House Teague?"}
+{"id": "general_train_0159", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "How do I fix the engine of my car?"}
+{"id": "general_train_0618", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Nehemiah Hubbard House"}
+{"id": "general_train_0422", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me what sport this professional athlete plays (NFL, NBA, MLB, etc.): Justin Herbert, LeBron James, Austin Ekeler, Joel Embiid, Juan Soto, Mookie Betts"}
+{"id": "general_train_0123", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these are Satellite and Planets: Hydra, Venus, Titan, Kerberos, Pluto, Jupiter, Moon"}
+{"id": "general_train_0515", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the US Open Golf Venues from 1981-1985"}
+{"id": "general_train_0456", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the strongest mobs in the online game called Minecraft?"}
+{"id": "general_train_0710", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Cuica, Kokles"}
+{"id": "general_train_0765", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was the coach for the Chicago Bulls when they won the NBA championship?"}
+{"id": "general_train_0257", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why does treasury bond price drop when bond yield increases?"}
+{"id": "general_train_0087", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who won highest number of Men's singles Wimbledon titles?"}
+{"id": "general_train_0144", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people need money?"}
+{"id": "general_train_0042", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why playing Phase 10 make people so angry?"}
+{"id": "general_train_0685", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name five teams in the Ligue 1 in France."}
+{"id": "general_train_0104", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the venues that were used for the US Open Golf tournament through the years 1986-1990"}
+{"id": "general_train_0546", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of some American states which border Mexico"}
+{"id": "general_train_0053", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the primary ingredients and spices that go into Greek cooking?"}
+{"id": "general_train_0056", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best way to get back in shape when over 50 years of age?"}
+{"id": "general_train_0290", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "How many months have less than 31 days?"}
+{"id": "general_train_0998", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are common ways to invest money?"}
+{"id": "general_train_0208", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "what is fish oil?"}
+{"id": "general_train_0066", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are 5 things to do when visiting Oahu, Hawaii?"}
+{"id": "general_train_0652", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best way to prep concrete before applying epoxy?"}
+{"id": "general_train_0334", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these drinks are caffeinated: water, coffee, tea, laptop, orange juice, lemonade, pre workout."}
+{"id": "general_train_0416", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The Khongjom Day is celebrated by which Indian state"}
+{"id": "general_train_0060", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether the following politicians are associated with California or Florida: Kamala Harris, Nancy Pelosi, Ron DeSantis, Marco Rubio, Charlie Christ, Diane Feinstein, Gavin Newsom"}
+{"id": "general_train_0819", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Fontomfrom, Ruan"}
+{"id": "general_train_0704", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Give me three ideas for a fun dinner party"}
+{"id": "general_train_0287", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is YouTube?"}
+{"id": "general_train_0879", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the value of x if x^2 = 4?"}
+{"id": "general_train_0694", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below companies based on their market capitalization.\nReliance, Adani Enterprise, Tanla, Globus Spirits, Apollo Hospitals, NELCO, Zee Entertainment Enterprises Ltd"}
+{"id": "general_train_0400", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Where can I find more information on Tau?"}
+{"id": "general_train_0793", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Rebana, Kudyapi"}
+{"id": "general_train_0177", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why is my electrical outlet not working?"}
+{"id": "general_train_0981", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the standard tuning for a 6 string guitar?"}
+{"id": "general_train_0242", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Can Solar panels help you maintain power during a storm ?"}
+{"id": "general_train_0870", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of ways to express your love to someone"}
+{"id": "general_train_0156", "type": "general", "source": "dolly", "category": "classification", "prompt": "In Islam, cateogorize each of the following as either 'haram' or 'halal'. Pork, Beef, Chicken, Fish, Alcohol, fasting."}
+{"id": "general_train_0631", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Queen Elizabeth II was crowned at Westminster Abbey on which date?"}
+{"id": "general_train_0711", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the essential skills required for a communication?"}
+{"id": "general_train_0522", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the different air routes for traveling between Genova (GOA) and San Francisco (SFO) from fastest to longest?"}
+{"id": "general_train_0936", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Toronto Maple Leafs is a team in the NHL. Who was their captain and star player in the early 2000s?"}
+{"id": "general_train_0588", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who designed Augusta National?"}
+{"id": "general_train_0792", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a citrus fruit or non citrus-fruit: apples, pears, watermelons, lemons, clementines, mandarines"}
+{"id": "general_train_0850", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Tombak, Cizhonghlu"}
+{"id": "general_train_0453", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a title by Isaac Asimov or Jules Verne: Pebble in the Sky, The Stars, Like Dust, Foundation, The Robots of Dawn, The Naked Sun, Around the World in Eighty Days, From the Earth to the Moon, Martin Paz, Journey to the Centre of the Earth, A Drama in the Air"}
+{"id": "general_train_0907", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What foods does a tortoise eat?"}
+{"id": "general_train_0661", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Collateral?"}
+{"id": "general_train_0172", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "If the sky is the ocean then what is a bird?"}
+{"id": "general_train_0732", "type": "general", "source": "dolly", "category": "classification", "prompt": "When giving examples of what is a verb and what is a noun, explain which of these words falls into which category. Slowly, wipe,  tidily, fully, jump, yell, sleep, talk, hopelessly."}
+{"id": "general_train_0827", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Manchester United the best football team in England?"}
+{"id": "general_train_0222", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is Linda Hargreaves"}
+{"id": "general_train_0741", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the teams in the NL Central Division in Major League Baseball?"}
+{"id": "general_train_0830", "type": "general", "source": "dolly", "category": "classification", "prompt": "Select the odd word from this list and explain why:\nChair\nSofa\nTable\nDinosaur\nCupboard"}
+{"id": "general_train_0090", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "How long does it take our sun to orbit the center of our galaxy"}
+{"id": "general_train_0935", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why does Daenerys Targaryen want to rule Westeros?"}
+{"id": "general_train_0476", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "On what day did the invasion of Normandy, France occur in World War II?"}
+{"id": "general_train_0570", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize each of the following instruments as either string or keyboard: Guitar, Violin, piano, harmonium, cello, accordion, banjo"}
+{"id": "general_train_0561", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which characters belong to DC or Marvel Universe? Ray Palmer, Ant-Man"}
+{"id": "general_train_0847", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "When did Hungary gain its independence?"}
+{"id": "general_train_0554", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a real or a fictional characters: professor Dumbledore, Mahatma Gandhi, King Arthur, captain Kirk, Luke skywalker, Julius Caesar"}
+{"id": "general_train_0636", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What's the appeal of a vacation rental on the Big Island of Hawaii?"}
+{"id": "general_train_0274", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the emblem of the United States Marine Corps?"}
+{"id": "general_train_0783", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is a good Manhattan recipe?"}
+{"id": "general_train_0247", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a good park in Redmond, WA"}
+{"id": "general_train_0798", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of basic ingredients for baking cookies"}
+{"id": "general_train_0103", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is the United States Military Academy called West Point?"}
+{"id": "general_train_0015", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List the British prime ministers since world war 2"}
+{"id": "general_train_0417", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do we need robots?"}
+{"id": "general_train_0266", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What is the best Florida Key"}
+{"id": "general_train_0451", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as names of Pokemon or pop music groups: ABBA, Moltres, Pikachu, Eagles, *NSYNC, TLC, Vaporeon, Snorlax, i5, Dream, Blondie, Charizard, Charmander, Fleetwood Mac"}
+{"id": "general_train_0776", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why are so many movies and tv shows merely recycled stories from previously successful stories ?"}
+{"id": "general_train_0224", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What should I do in Ho Chi Minh City, Vietnam for a day?"}
+{"id": "general_train_0003", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Write a brief summary of Nezami Ganjavi's Layli and Majnun."}
+{"id": "general_train_0933", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Swift?"}
+{"id": "general_train_0780", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was declared as Person of the Year by  Time Magazine in 2019?"}
+{"id": "general_train_0666", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "how to give a great presentation"}
+{"id": "general_train_0108", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me some examples of igneous rocks."}
+{"id": "general_train_0963", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Please write me a short children's bedtime story about a frog, a tree, and the moon. Make the moral of the story about appreciating what you have in life."}
+{"id": "general_train_0760", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which one of these is different than others - Football, Hockey, Basketball, Baseball, Cricket, Lacrosse."}
+{"id": "general_train_0409", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best place for tacos in San Francisco?"}
+{"id": "general_train_0613", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is kombucha?"}
+{"id": "general_train_0571", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How to decide what type of dog you want to purchase or adopt?"}
+{"id": "general_train_0713", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "The latest Gold Medal was won by Neeraj Chopra in"}
+{"id": "general_train_0974", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best way to make Indian ginger tea?"}
+{"id": "general_train_0167", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Pandeiro, Kudlung"}
+{"id": "general_train_0324", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a concise and somewhat funny email about making a betting pool for the 2023 Masters golf tournament"}
+{"id": "general_train_0048", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was India's first Deputy Prime Minister and Home Minister"}
+{"id": "general_train_0628", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What famous surfers have died while surfing?"}
+{"id": "general_train_0625", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who wrote The Godfather?"}
+{"id": "general_train_0229", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "My heating bill is too high.  How can I lower it?  Give me three suggestions."}
+{"id": "general_train_0496", "type": "general", "source": "dolly", "category": "classification", "prompt": "What are the different types of art?"}
+{"id": "general_train_0521", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of video game systems from the past few decades"}
+{"id": "general_train_0772", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which soccer player has the most number of career goals?"}
+{"id": "general_train_0207", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me list of top 10 countries by GDP"}
+{"id": "general_train_0977", "type": "general", "source": "dolly", "category": "classification", "prompt": "Is the following statement true or false: the earth is the third planet from the sun?"}
+{"id": "general_train_0284", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the best vegetables for new gardeners to try growing?"}
+{"id": "general_train_0956", "type": "general", "source": "dolly", "category": "classification", "prompt": "Group these colors based on their warmth and coldness; red, yellow, purple, orange, green, blue"}
+{"id": "general_train_0762", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of different cat species that are good for people with allergies."}
+{"id": "general_train_0556", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a sports car or family car: porsche cayman, subaru brz, toyota camry?"}
+{"id": "general_train_0914", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is Microsoft a FAANG stock?"}
+{"id": "general_train_0185", "type": "general", "source": "dolly", "category": "classification", "prompt": "If you find yourself being pursued by a hungry bear in the woods, label each of these items in your backpack as either 'useful', 'not useful', or 'an unfortunate choice to pack':  a fish, a gun, a book, a hamburger."}
+{"id": "general_train_0152", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What does AWS stand for?"}
+{"id": "general_train_0463", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the names of five of the best Pokemon cards and why?"}
+{"id": "general_train_0312", "type": "general", "source": "dolly", "category": "classification", "prompt": "When driving a car, categorize the following as either \"increasing safety\" or \"decreasing safety\": Wearing Seatbelt, Drinking Alcohol, Texting, Aligning Mirrors, Airbags"}
+{"id": "general_train_0564", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Which state is the city of Springfield from in the Simpsons?"}
+{"id": "general_train_0406", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why is Muhammad Ali called the greatest boxer of all time?"}
+{"id": "general_train_0542", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who says Pi is Wrong?"}
+{"id": "general_train_0075", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name some popular video games exclusive to Sony’s Playstation game consoles."}
+{"id": "general_train_0550", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which author wrote the ‘Winnie-the-Pooh’ books?"}
+{"id": "general_train_0318", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What should I wear in the summer?"}
+{"id": "general_train_0621", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who invented the airplane?"}
+{"id": "general_train_0350", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is SAML?"}
+{"id": "general_train_0922", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How to travel from Hamburg to Munich?"}
+{"id": "general_train_0349", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are the parts of a sail?"}
+{"id": "general_train_0779", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What type of battery should I get to power my trolling motor?"}
+{"id": "general_train_0023", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a Keystone?"}
+{"id": "general_train_0848", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who finally conquered Constantinople?"}
+{"id": "general_train_0990", "type": "general", "source": "dolly", "category": "classification", "prompt": "who is a feminist writer : simone de beauvoir, simone veil, virginia woolf, Gisèle halimi, Voltaire, Marquis de Sade"}
+{"id": "general_train_0770", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize each of the vehicles as a car, truck, or van: Tesla Model 3, Ford F150, Chevy Silverado, Toyota Sienna, Honda Odyssey, Toyota Tacoma, Dodge Dart"}
+{"id": "general_train_0209", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Tell me a fun fact about Boca Raton, Florida"}
+{"id": "general_train_0061", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What TV show featured the Halliwell sisters that found they were witches that needed to battle demons and the forces of darkness?"}
+{"id": "general_train_0342", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which car manufacturer is German or American: Ford, Brabus"}
+{"id": "general_train_0446", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Washboard, Schrammel gitarre"}
+{"id": "general_train_0601", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the best food place in Bangalore?"}
+{"id": "general_train_0811", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people chose to homeschool their children?"}
+{"id": "general_train_0696", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Do dogs have a third eye?"}
+{"id": "general_train_0624", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Why should I rent my house to you?"}
+{"id": "general_train_0823", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What empire was Augustus the leader of?"}
+{"id": "general_train_0557", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why do children sometimes leave milk and cookies out on Christmas Eve?"}
+{"id": "general_train_0297", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List the five most important quick keys on a PC"}
+{"id": "general_train_0530", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "what is a project milestone?"}
+{"id": "general_train_0363", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are some nice activities to do in the Netherlands in spring?"}
+{"id": "general_train_0410", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Taal, Akonting"}
+{"id": "general_train_0217", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which American president appears on a one-dollar bill?"}
+{"id": "general_train_0778", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How can you identify and suss out misinformation seen in so-called news stories and on social media?"}
+{"id": "general_train_0337", "type": "general", "source": "dolly", "category": "classification", "prompt": "You and your friends are discussing the best tier ratings of common London-based football teams. You are trying to determine whether Chelsea F.C., Arsenal F.C., Tottenham Hotspur F.C., West Ham United F.C., Fulham F.C. and Crystal Palace F.C. are considered by fans to be the 'best', 'ok' and 'worst'."}
+{"id": "general_train_0679", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What makes a formula one car so fast?"}
+{"id": "general_train_0202", "type": "general", "source": "dolly", "category": "classification", "prompt": "Are turtles amphibians or reptiles?"}
+{"id": "general_train_0412", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Indian national anthem?"}
+{"id": "general_train_0420", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many planets are there?"}
+{"id": "general_train_0782", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below substances based on their natural physical state.\nWater, Mercury, Copper, Oxygen, Nitrogen, Wood"}
+{"id": "general_train_0081", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the below states based on which coast they are located .\nConnecticut, Delaware, Florida, Georgia, Maine, Maryland, California, Oregon"}
+{"id": "general_train_0304", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the difference between a lion and a tiger?"}
+{"id": "general_train_0336", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is AI a risk to humanity?"}
+{"id": "general_train_0085", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of major soccer leagues in Europe."}
+{"id": "general_train_0037", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these are languages in India and which are not Indian Languages: English, Hindi, Ukranian, French, Spanish, Hindi, Kannada, Tulu, Mandrian, Tamil, Taiwanese, Korean, Japanese, Assamese, Sanskrit, Urdu, Telugu, Russian, German, Italian, Arabic, Dutch, Welsh, Gujrati, Somali, Pahari, punjabi"}
+{"id": "general_train_0404", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "When you get a new dog, how to prepare the living space?"}
+{"id": "general_train_0994", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Different uses for glass"}
+{"id": "general_train_0866", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How was the Grammy Award named?"}
+{"id": "general_train_0814", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each country as landlocked or not landlocked: China, Bolivia, Paraguay, Morocco, Ireland, Austria, Switzerland"}
+{"id": "general_train_0840", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What year did Wyoming become a state?"}
+{"id": "general_train_0833", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between an evergreen and deciduous tree?"}
+{"id": "general_train_0413", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of books that are long and hard to read. The sort of books with which I could impress someone who read a lot."}
+{"id": "general_train_0941", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following plates as either food or a cocktail: sushi, mojito, quiche, tacos, moscow mule, old fashioned, pizza, pasta, sandwich, pho, margarita, martini, ramen"}
+{"id": "general_train_0934", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Give me a list of 5 neglected tropical diseases"}
+{"id": "general_train_0874", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many Presidential Medals of Freedom recipients did John Fitzgerald Kennedy choose?"}
+{"id": "general_train_0041", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of the last 10 UK Prime Ministers"}
+{"id": "general_train_0629", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the fastest person on earth?"}
+{"id": "general_train_0757", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why age 27 is given so much importance specially in Music industry?"}
+{"id": "general_train_0062", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "5 ways Voldemort could have killed Harry Porter"}
+{"id": "general_train_0333", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the best data warehouse"}
+{"id": "general_train_0379", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are 6 natural resources of Africa?"}
+{"id": "general_train_0829", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the best Dave Matthews Band songs of all time?"}
+{"id": "general_train_0158", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where was the 11th BRICS held?"}
+{"id": "general_train_0058", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who came in first place in Formula One the last ten years?"}
+{"id": "general_train_0301", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is considered a good meal?"}
+{"id": "general_train_0020", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these sports require a ball or not to play: basketball, hockey, track and field, soccer, surfing, water polo, karate, football, gymnastics, skateboarding, golf, tennis, boxing, baseball, rugby, weightlifting, softball, rowing"}
+{"id": "general_train_0803", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is called Napoleon of Iran?"}
+{"id": "general_train_0477", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Thattai, Tanpura"}
+{"id": "general_train_0055", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the study of flags called?"}
+{"id": "general_train_0280", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do I open a pomegranate without exploding?"}
+{"id": "general_train_0437", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is Nando's?"}
+{"id": "general_train_0986", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Sikulu, Sharki"}
+{"id": "general_train_0524", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Cauliflower rice is not that fun to eat in its bland form. Is there anything interesting and tasty I can cook with cauliflower rice?"}
+{"id": "general_train_0962", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a city or a country: Delhi, China, Tokyo, Australia, India, Kuala Lumpur, Egypt, Morocco, Paris, London, Finland, Dubai, Angola, Chennai, Cape Town, Guinea, Ivory Coast, Ecuador, Sao Paulo, Toronto, Iran, Moscow, Berlin, Slovenia, Prague, Italy, Milan, Argentina, Cuba, Cambodia, Brunei, Jakarta, Manila"}
+{"id": "general_train_0377", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some of the most well-known castles in the Loire Valley in France?"}
+{"id": "general_train_0674", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Ekwe, Balalaika"}
+{"id": "general_train_0268", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why are some places in the world warmer than others?"}
+{"id": "general_train_0968", "type": "general", "source": "dolly", "category": "classification", "prompt": "Choose the word which is different from the rest:  Raid, Attack, Assault, Defence, Ambush"}
+{"id": "general_train_0712", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Tell me an uplifting story about a recently departed dear friend and how she continues to inspire and guide me.  Use references from Star Wars to drive the point home."}
+{"id": "general_train_0877", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which characters belong to DC or Marvel Universe? Catwoman, Black Cat"}
+{"id": "general_train_0859", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "In the game of baseball, if a batter achieves three strikeouts in one game what is that called?"}
+{"id": "general_train_0358", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some plastic use reduction ideas"}
+{"id": "general_train_0110", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some types of things you can cook at a campfire?"}
+{"id": "general_train_0828", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was given the Booker Prize 2020?"}
+{"id": "general_train_0347", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either caloric or low-fat products: butter, turnips, oils, salad dressings, spinach, sugar, water, nuts, seeds, dry bread, zucchini, strawberries, dry cereal, crackers, tomatoes, egg yolk, avocado, dried fruit, ananas, red meat, pizza, salmon, ketchup, watermelon"}
+{"id": "general_train_0392", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Rakatak, K'ni"}
+{"id": "general_train_0094", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why mobile is bad for human"}
+{"id": "general_train_0117", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Is 95 degrees Fahrenheit considered to be hot weather?"}
+{"id": "general_train_0898", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What’s a typical dish in Brazil?"}
+{"id": "general_train_0289", "type": "general", "source": "dolly", "category": "classification", "prompt": "In the anime Saint Seiya, who of the following characters is not the core 5 of the Bronze Saint Cloth: Pegasus Seiya, Dragon Shiryu, Cygnus Hyoga, Andromeda Shun, Phoenix Ikki, Aries Mu, Gemini Saga, Virgo Shaka"}
+{"id": "general_train_0351", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What dishes can we eat as a Vegan?"}
+{"id": "general_train_0532", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "what are non-fungible token"}
+{"id": "general_train_0723", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Will immunity increase when you have pets like Dogs/Cats?"}
+{"id": "general_train_0881", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the best complex board games for two players?"}
+{"id": "general_train_0709", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me four ideas for my 7 year old daughters birthday party"}
+{"id": "general_train_0785", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is another name for downhill skiing?"}
+{"id": "general_train_0430", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some of the most important attributes of spacecraft battery and how are these attributes realized?"}
+{"id": "general_train_0186", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of the past five United Kingdom Prime Ministers"}
+{"id": "general_train_0323", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How many items is in a baker's dozen?"}
+{"id": "general_train_0191", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Are there rules that you should live by to be happy?"}
+{"id": "general_train_0077", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What to do in Seattle in 48 hours?"}
+{"id": "general_train_0447", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What does a typical financial planning and analysis team structure consist of?"}
+{"id": "general_train_0425", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How should I pick a name for my baby?"}
+{"id": "general_train_0952", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How does a Husqvarna automatic lawn mower operate."}
+{"id": "general_train_0210", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Kate's parents have three kids. The first kid's name is Peter, the second kid's name is Parker. What is the third kid's name?"}
+{"id": "general_train_0752", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Naqara, Bouzouki"}
+{"id": "general_train_0583", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How do I travel from SF to Aspen ski resorts?"}
+{"id": "general_train_0128", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is DNA sequence assembly?"}
+{"id": "general_train_0455", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Linux?"}
+{"id": "general_train_0315", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some of the best books written by Indian Authors?"}
+{"id": "general_train_0669", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the highest run getter in cricket?"}
+{"id": "general_train_0488", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of these US Presidents was Republican or Democrat: Dwight Eisenhower, John Kennedy, Lyndon Johnson, Richard Nixon, Gerald Ford, Jimmy Carter"}
+{"id": "general_train_0466", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which Roman general was conspired against and assassinated that is quoted \"Et tu, Brute?\"?"}
+{"id": "general_train_0484", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Queen Elizabeth II was born on April 21, 1926 in"}
+{"id": "general_train_0593", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What makes a good sales account executive?"}
+{"id": "general_train_0164", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me 5 facts about Singapore"}
+{"id": "general_train_0992", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either cities in Europe or in the United States: Sevilla, Boston, Miami, Dallas, New York, Paris, Frankfurt, Seattle, Milan"}
+{"id": "general_train_0559", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following words are conjunctions, and which are prepositions: and, between, but, for, in, of, on, or, under, yet"}
+{"id": "general_train_0635", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the list of ingredients for the Lebanese tabbouleh recipe?"}
+{"id": "general_train_0900", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which animal is domesticated or wild: Goldfish, Sika deer"}
+{"id": "general_train_0886", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which one among the following three words is different to the others: Novelty, Playful, Irresistible? Why?"}
+{"id": "general_train_0013", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Who are some of the best guitarists of all time?"}
+{"id": "general_train_0880", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is Oren Middlebrook"}
+{"id": "general_train_0035", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between the words ‘this’ and ‘that’?"}
+{"id": "general_train_0198", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the largest pollutant?"}
+{"id": "general_train_0064", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following are fruits and which are vegetables, from this list: Tomatoes, Carrots, Onions, Broccoli, Mushrooms, Cauliflower, Cabbage, Chives, Grapes, Sausages?"}
+{"id": "general_train_0996", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How did Abraham Lincoln die?"}
+{"id": "general_train_0253", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How many types of elk are found in North America?"}
+{"id": "general_train_0837", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a paragraph to convince someone to visit Porto Portugal."}
+{"id": "general_train_0927", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these golfers are right-handed or left-handed: Phil Mickelson, Sergio Garcia, Bubba Watson, Kevin Na, Carlos Ortiz, Brooks Koepka"}
+{"id": "general_train_0419", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is there really no speed limit on the German Autobahn?"}
+{"id": "general_train_0558", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Is it possible to raise your child trilingual?"}
+{"id": "general_train_0176", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is The Netherlands?"}
+{"id": "general_train_0427", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Tell me a joke involving a bird native to Antarctica."}
+{"id": "general_train_0891", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of these characters are from the Mario universe: Yoshi, Zelda, King Kong, Luigi, Princess Peach, Link, Bowser, Alex Rodriguez."}
+{"id": "general_train_0567", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who is playing in 2023 women’s NCAA championship game?"}
+{"id": "general_train_0707", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of environment conscious clothing brands."}
+{"id": "general_train_0039", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "write a short poem about gratitude to my sister friends who lead Obon dancing with me every year"}
+{"id": "general_train_0658", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What wine is the Oregon Willamette Valley known for?"}
+{"id": "general_train_0125", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the most dangerous motorcycle race in the world?"}
+{"id": "general_train_0697", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of data structures with O(1) access time"}
+{"id": "general_train_0807", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Tell me about the American Civil War"}
+{"id": "general_train_0483", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Bell plate, Hululu"}
+{"id": "general_train_0146", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Wat id DNA annotation?"}
+{"id": "general_train_0536", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the sport of Ultimate?"}
+{"id": "general_train_0178", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How should I sleep train my baby?"}
+{"id": "general_train_0863", "type": "general", "source": "dolly", "category": "classification", "prompt": "I need to work out which of the following plants are edible and which are not: coleus, dandelions, yellow oleander, foxglove, roses, deadly nightshade, forsythia, begonia, angel's trumpets."}
+{"id": "general_train_0864", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "How are Social Security and Medicare in the USA funded?"}
+{"id": "general_train_0414", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where is the basketball Hall of Fame?"}
+{"id": "general_train_0469", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the vehicles based on the number of wheels use to ply on.\nAutorickshaw, SUV, Sedan, Motorcycles"}
+{"id": "general_train_0228", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me which of these Australian cities are on the coast and which are inland. Brisbane, Melbourne, Canberra, Adelaide, Hobart, Darwin and Perth."}
+{"id": "general_train_0523", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify the bird from the list: Mouse, Balearic shearwater, Giraffe"}
+{"id": "general_train_0985", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is stream processing ?"}
+{"id": "general_train_0097", "type": "general", "source": "dolly", "category": "classification", "prompt": "whats needed to make a biryani?\n\nrice\nchicken\nhoney\nsugar\noil\npot\ntowel\nbarbeque\nonions\noven"}
+{"id": "general_train_0949", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "I have a large ball, what games can I play?"}
+{"id": "general_train_0959", "type": "general", "source": "dolly", "category": "classification", "prompt": "When talking about paint colours, which one of these colours is considered \"cold\", \"warm\" or \"both\". Both meaning the way the colour is perceived depends on the colours surrounding it.\nYellow, Yellow-Orange, Orange, Red-Orange, Red, Red-Violet, Violet, Blue-Violet, Blue, Blue-Green, Green, Yellow-Green"}
+{"id": "general_train_0007", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who received the maximum number of Oscar awards of all time?"}
+{"id": "general_train_0763", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which Dutch explorer reached Tasmania and New Zealand in 1642?"}
+{"id": "general_train_0553", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Summarize the Challenger Sales Methodology for me"}
+{"id": "general_train_0482", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Ghatam, Monochord"}
+{"id": "general_train_0338", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What came first the chicken or the egg?"}
+{"id": "general_train_0489", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are red wigglers?"}
+{"id": "general_train_0040", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify these animals as either a reptile or an amphibian"}
+{"id": "general_train_0897", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How can I become the best person?"}
+{"id": "general_train_0078", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following bands as Classic Rock , or not: Led Zeppelin, Jimi Hendrix, Journey, Rolling Stones, Miley Cyrus, Taylor Swift, Aerosmith"}
+{"id": "general_train_0215", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Should I use a dynamic microphone or a condenser microphone for recording a podcast? What about streaming on twitch or making youtube videos? Should I ever use a ribbon microphone?"}
+{"id": "general_train_0541", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How can one get better at tennis?"}
+{"id": "general_train_0320", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What cities should someone visit during a trip to Morocco?"}
+{"id": "general_train_0953", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why does oil float on water?"}
+{"id": "general_train_0043", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the books in Harry Potter series in order?"}
+{"id": "general_train_0919", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a letter to your Mom and Dad asking whether or not I can study abroad during my Junior year in college."}
+{"id": "general_train_0508", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write critical success factors for a proposal to a company called ABC for an Enterprise Application Integration (EAI) effort"}
+{"id": "general_train_0100", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Suggest some sports I can do solo?"}
+{"id": "general_train_0369", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the universe made of?"}
+{"id": "general_train_0549", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Classify the sentiment of this piece of text as either positive or negative: “I am not pretty. I am not beautiful. I am as radiant as the sun.”"}
+{"id": "general_train_0016", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the difference between a Narrow Transformation and Wide Transformation"}
+{"id": "general_train_0450", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "How to prevent the extinction of the human species?"}
+{"id": "general_train_0706", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Conga, Ninera"}
+{"id": "general_train_0328", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "List the ten episode titles from the second season of \"Game of Thrones\" in broadcast order."}
+{"id": "general_train_0492", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is man's best friend?"}
+{"id": "general_train_0731", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a list of 3 good ways to gain weight."}
+{"id": "general_train_0240", "type": "general", "source": "dolly", "category": "classification", "prompt": "are the following musical instruments or not?\ntypewriter\ncomputer\nguitar\nviolin\nflute\nbedsheets\nbat\nball\npiano\nharmonium\ntabla\nblinds"}
+{"id": "general_train_0957", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Dunkin' Donuts so popular?"}
+{"id": "general_train_0736", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is CAPTCHA?"}
+{"id": "general_train_0676", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Does my Myers-Briggs personality type determine my long-term career potential?"}
+{"id": "general_train_0321", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is Unified Payments Interface (UPI) in India"}
+{"id": "general_train_0311", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Can you write down some different boroughs of New York City?"}
+{"id": "general_train_0375", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify the cities based on whether they are located in Namibia or Lithuania.\nKlaipėda, Oshakati, Kaunas, Windhoek, Vilnius, Rundu"}
+{"id": "general_train_0944", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these animals can be pets? Wolf, dog, rabbit, squirrel, cat, lion."}
+{"id": "general_train_0767", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the creator of Python?"}
+{"id": "general_train_0755", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Inflation?"}
+{"id": "general_train_0575", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a short poem about the relevance of AI in the workplace in the style of Edgar Allan Poe's The Raven."}
+{"id": "general_train_0513", "type": "general", "source": "dolly", "category": "classification", "prompt": "What is the difference between a coastal cruising and blue water sailboat?"}
+{"id": "general_train_0700", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What country has the most active valcanoes in the world?"}
+{"id": "general_train_0832", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the Genomie Aggregation Databaise (genomAD)?"}
+{"id": "general_train_0378", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "are new year resolutions effective?"}
+{"id": "general_train_0574", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What countries are in the European Union?"}
+{"id": "general_train_0742", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "I'm a vegan and traveling to new york city next month, can you suggest some vegan restaurants that i can eat at during my trip?"}
+{"id": "general_train_0105", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of the following venomous snakes lay eggs: copperhead, water moccasin, rattlesnake, coral snake."}
+{"id": "general_train_0975", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why are kids inquisitive?"}
+{"id": "general_train_0133", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "I bought a new shirt online but I changed my mind. How can I return it?"}
+{"id": "general_train_0200", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is Hornachuelos?"}
+{"id": "general_train_0893", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which are some famous cuisines from Rajasthan, India?"}
+{"id": "general_train_0316", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Define Part of Speech"}
+{"id": "general_train_0335", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What wine varietal is the most popular produced in Oregon?"}
+{"id": "general_train_0252", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What do political scientists mean when they refer to “home-style”?"}
+{"id": "general_train_0657", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some common types of high heel shoes?"}
+{"id": "general_train_0988", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether each of these wine regions is in California or Italy: Napa, Sonoma, Healdsburg, Tuscany, Veneto"}
+{"id": "general_train_0028", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is the attraction in the United States for the Jeep Wrangler?"}
+{"id": "general_train_0987", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Malimba, Langspil"}
+{"id": "general_train_0255", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the colors of the sky during a sunset?"}
+{"id": "general_train_0672", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or percussion: Cymbal, Kontigi"}
+{"id": "general_train_0249", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are ways to calm myself down when I get upset?"}
+{"id": "general_train_0961", "type": "general", "source": "dolly", "category": "classification", "prompt": "Are these oceans or lakes: Superior, Michigan, Keuka, Ontario, Tahoe. and Yellowstone?"}
+{"id": "general_train_0009", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Describe euphoria"}
+{"id": "general_train_0270", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bullet list of 8 different pastel colors I could paint my wall"}
+{"id": "general_train_0080", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a unit trust?"}
+{"id": "general_train_0068", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Where did Rock and Roll come from?"}
+{"id": "general_train_0461", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is one Earth day?"}
+{"id": "general_train_0680", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What to do when you are bored?"}
+{"id": "general_train_0852", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of the top 10 NBA basketball players of all time"}
+{"id": "general_train_0940", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Give me a bulleted list of the five most recent Italian prime ministers and tell me how many years they served as the prime minister"}
+{"id": "general_train_0251", "type": "general", "source": "dolly", "category": "classification", "prompt": "Categorize each of the following with their associated holiday, either \"Christmas\", \"Easter\" or \"Halloween\". Bunny, egg, cobwebs, candy bucket, candy basket, lights, Santa"}
+{"id": "general_train_0099", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "List the 7 most recent US Speakers of the House (newest to oldest)."}
+{"id": "general_train_0537", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Why do people need sleep?"}
+{"id": "general_train_0937", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me whether these pokemon are electric or grass type: Pikachu, Bulbasaur, Zapdos, Voltorb, Oddish, Bellsprout"}
+{"id": "general_train_0140", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "In the field of economics, what is considered a monopoly?"}
+{"id": "general_train_0971", "type": "general", "source": "dolly", "category": "classification", "prompt": "Tell me if the following activities are healthy or harmful: sleeping, running, eating fruit, smoking, listening to music, drinking alcohol, occasional cocaine usage, hiking by yourself in the desert with no water, eating McDonald’s"}
+{"id": "general_train_0862", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What year was the Ice Bowl played in?"}
+{"id": "general_train_0565", "type": "general", "source": "dolly", "category": "classification", "prompt": "State if the below is a haiku?\n\"boiling hot lava\n  bubbles beneath the earths crust\nerupts sparkling fire\""}
+{"id": "general_train_0906", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Tell me some of the rivers that flow through Europe, in alphabetical order."}
+{"id": "general_train_0703", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What could be a clean, inexpensive and efficient way of transportation?"}
+{"id": "general_train_0192", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which animal species is alive or extinct: Repenomamus, Jaguar"}
+{"id": "general_train_0143", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why do people like cats?"}
+{"id": "general_train_0130", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is a difference between alligators and crocodiles?"}
+{"id": "general_train_0931", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the best books of the 19th century?"}
+{"id": "general_train_0428", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is the prime minister of India"}
+{"id": "general_train_0878", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is best creator's platform"}
+{"id": "general_train_0902", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Java?"}
+{"id": "general_train_0667", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some ways to reuse smoked brisket?"}
+{"id": "general_train_0714", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the team that Michael Jordan played?"}
+{"id": "general_train_0038", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the downside of using mulch for your landscape?"}
+{"id": "general_train_0865", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is better a mac or a PC?"}
+{"id": "general_train_0199", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Why did the San Francisco 49ers lose some fans in the mid-2000s?"}
+{"id": "general_train_0098", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name a good ski mountain in Vermont"}
+{"id": "general_train_0004", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "Describe some different ways to stop your car from being stolen?"}
+{"id": "general_train_0468", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is merino wool a great material for clothing?"}
+{"id": "general_train_0248", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What is success"}
+{"id": "general_train_0960", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the solar system planets?"}
+{"id": "general_train_0361", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "What is the best location for an all-season vacation home with proximity to Philadelphia?"}
+{"id": "general_train_0788", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What food is served at a Mexican restaurant?"}
+{"id": "general_train_0677", "type": "general", "source": "dolly", "category": "classification", "prompt": "Classify each of the following as either a Sega or Nintendo game: Super Mario Bros, Sonic the Hedgehog, Altered Beast, Road Rash, Legend of Zelda, Ecco the Dolphin, ToeJam & Earl, Metroid, Chrono Trigger, Donkey Kong Country"}
+{"id": "general_train_0195", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Who was the most prolific religious leader ever?"}
+{"id": "general_train_0729", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a short paragraph on the impact of nutrition on human health."}
+{"id": "general_train_0160", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What does it mean if a dinner \"smacks\"?"}
+{"id": "general_train_0269", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "what is a dog?"}
+{"id": "general_train_0405", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How to introduce a new cat to the household if you already have cats?"}
+{"id": "general_train_0464", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Intel Xeon good for?"}
+{"id": "general_train_0724", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How does a push rod internal combustion engine work?"}
+{"id": "general_train_0487", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What's the easiest way to make friends when traveling alone?"}
+{"id": "general_train_0761", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Imagine a world where life expectancy is fixed and the same for everyone at birth, yet people can engage in life expectancy \"donation\" – meaning that someone can extend your life three years longer at the expense of theirs. Talk about a likely scenario in this world that involves voluntary donation."}
+{"id": "general_train_0205", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the PEDALS method"}
+{"id": "general_train_0183", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the names of popular Alternative music bands from the 1980s and 1990s."}
+{"id": "general_train_0201", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are the10 best NCAA Basketball programs all-time?"}
+{"id": "general_train_0002", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What famous character did William B. Davis portray?"}
+{"id": "general_train_0135", "type": "general", "source": "dolly", "category": "classification", "prompt": "Separate the following suburbs into those that border, and do not border, the Brisbane River: Indooroopilly, Bulimba, St Lucia, Newstead, Wilston, West End, Toowong, Bowen Hills and, Wooloongabba."}
+{"id": "general_train_0923", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who are the top 5 non-fiction writers of all time?"}
+{"id": "general_train_0838", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What are different types of optical illusions?"}
+{"id": "general_train_0088", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How much wood would a woodchuck chuck if a woodchuck could chuck wood?"}
+{"id": "general_train_0520", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What is the political system of Germany?"}
+{"id": "general_train_0006", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What age should babies be potty trained?"}
+{"id": "general_train_0119", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What were the top 3 best-selling PlayStation 2 video games?"}
+{"id": "general_train_0233", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who is raiden shogun?"}
+{"id": "general_train_0047", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Which rock band from the 2000s is the most influential?"}
+{"id": "general_train_0592", "type": "general", "source": "dolly", "category": "brainstorming", "prompt": "What are some common vegetables and fruits to put on tacos?"}
+{"id": "general_train_0131", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who was the first person to do spacewalk?"}
+{"id": "general_train_0818", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is the difference between benefits and compensation?"}
+{"id": "general_train_0112", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Rafael Nadal so successful on clay courts?"}
+{"id": "general_train_0799", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What age would a child become a tween?"}
+{"id": "general_train_0184", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "Write a letter to my boss that convinces them that I deserve a raise."}
+{"id": "general_train_0854", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What is Renaissance?"}
+{"id": "general_train_0390", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "What should I do during a visit to Indianapolis?"}
+{"id": "general_train_0211", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Who were the original Fantastic Four in the comics?"}
+{"id": "general_train_0980", "type": "general", "source": "dolly", "category": "classification", "prompt": "You've bought a condominium in the city, your first home, with more rooms than your previous apartments. It doesn't have a garage or any yard. Which of the following items would be handy? A lawnmower, a bus pass, a security system, more bathroom towels, wall art, gardening tools, a washer and dryer set, a car"}
+{"id": "general_train_0442", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are the most successful Premier League football teams?"}
+{"id": "general_train_0745", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or woodwind: Tenor violin, Bass flute"}
+{"id": "general_train_0633", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "Name five water Pokemon."}
+{"id": "general_train_0645", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "Why is Kylie Jenner famous?"}
+{"id": "general_train_0754", "type": "general", "source": "dolly", "category": "creative_writing", "prompt": "write a story about the first contact of Alien would be"}
+{"id": "general_train_0371", "type": "general", "source": "dolly", "category": "classification", "prompt": "Identify which instrument is string or woodwind: Lirone, Fife"}
+{"id": "general_train_0885", "type": "general", "source": "dolly", "category": "open_qa", "prompt": "What are some well known movies with Leonardo DiCaprio?"}
+{"id": "general_train_0649", "type": "general", "source": "dolly", "category": "general_qa", "prompt": "How can I become a pilot?"}
+{"id": "general_train_0876", "type": "general", "source": "dolly", "category": "classification", "prompt": "Which of these are Pixar movies? Finding Nemo, Shrek, Avatar, Toy Story, Fast and Furious, Up, Inside Out, Turning Red, Everything Everywhere All at Once, John Wick 4, Ice Age, Madagascar, Incredibles 2"}
